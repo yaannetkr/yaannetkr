@@ -1,6 +1,6 @@
 # Hi there, I'm Anna 👋
 ## I'm a data analyst, deputy director and artist. All this together! 
-🔭 My experience as an executive assistant led me to data analytics
+🔭 My experience as an executive assistant led me to data analytics.
 
 ⚡ First I looked for "bugs" in speech, and now - in datasets. So, my path to data analytics was through repeatedly correcting the "R". 
 
